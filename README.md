@@ -58,13 +58,13 @@ Trailed is a luggage, backpack and duffle e-commerce application built using the
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/saam-rgb/Trailed-v2.git
+   git clone https://github.com/Anshul1321/Trailed-PG.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd Trailed-v2
+   cd Trailed-PG
    ```
 
 3. Install dependencies for both client and server:
